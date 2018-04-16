@@ -1,0 +1,3 @@
+# Descripcion General
+
+El presente proyecto consiste en el diseño e implementacion a escala de un Sistema de control de trafico inteligente, donde a partir de la adquisición de datos provenientes de diversos sensores, se procederá a realizar luego del procesamiento, la toma autónoma de decisiones respecto a la asignación de los tiempos de cada semáforo de una intersección de 2 vías. Para estas decisiones se tomaran en cuenta variables como flujo de vehículos y largo de cola, sin contar con que se podrá identificar también los tipos de vehículos transitando por la vía a partir de una clasificación por altura. 
